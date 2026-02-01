@@ -1,0 +1,18 @@
+<div class="container border my-4 d-flex flex-column p-4 justify-content-center">
+<h1 class="text-center">Register</h1>
+<form (ngSubmit)="register()">
+    <div class="mb-3">
+      <label for="unameinput"  class="form-label">Username</label>
+      <input type="text" [(ngModel)]="user.username" name="username" class="form-control" id="unameinput" placeholder="Your Name">
+    </div>
+    <div class="mb-3">
+      <label for="emailinput"  class="form-label">Email</label>
+      <input type="email" [(ngModel)]="user.email" name="email" class="form-control" id="emailinput" placeholder="name@example.com">
+    </div>
+    <div class="mb-3">
+      <label for="passinput"  class="form-label">Password</label>
+      <input type="password" [(ngModel)]="user.password" name="password" class="form-control" id="passinput" placeholder="******">
+    </div>
+    <button type="submit" class="btn btn-primary" style="width: 100px; height: 50px;" data-mdb-ripple-init>Submit</button>
+    </form>
+    </div>

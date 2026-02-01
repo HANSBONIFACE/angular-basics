@@ -1,0 +1,16 @@
+<div class="">
+    <div class="container border my-5 d-flex flex-column p-4 justify-content-center">
+    <h1 class="text-center">Login</h1>
+    <form (ngSubmit)="login()">
+      <div class="mb-3">
+        <label for="emailinput" class="form-label">Email</label>
+        <input type="email" [(ngModel)]="email" name="email" class="form-control" id="emailinput" placeholder="name@example.com">
+      </div>
+      <div class="mb-3">
+        <label for="passinput" class="form-label">Password</label>
+        <input type="password" [(ngModel)]="password" name="password" class="form-control" id="passinput" placeholder="******">
+      </div>
+      <button type="submit" class="btn btn-primary" style="width: 100px; height: 50px;" data-mdb-ripple-init>Button</button>
+    </form>
+    </div>
+</div>

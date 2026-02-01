@@ -1,0 +1,30 @@
+<div class="vh-100">
+<div class=" container d-flex flex-column justify-content-center align-items-center m-5">
+<h1>Angular Project</h1>
+<h2>{{databinding}}</h2>
+<h3>{{version}}</h3>
+
+<div class="bg-dark d-flex justify-content-center m-3 rounded-circle" style="height: 150px;width: 150px;"><img [src]="imgUrl" width="130px" class="my-4" alt=""></div>
+@if(isStatus){
+    <button type="button" (click)="btnClick()" class="btn btn-dark mb-5" style="width: 150px; height: 50px;" data-mdb-ripple-init>Get Started</button>
+}
+@else{
+    <h1>Error</h1>
+}
+<!-- event binding using $event -->
+ <label for=""> Event Binding using $event</label>
+<input (change)="getDetails($event)" type="text">
+<!-- template reference variable -->
+<label for="">Template Reference Variable
+
+</label>
+<input type="text" #inputData (change)="getName(inputData)">
+@for (item of todos; track $index) {
+    <h2>{{item.todo}}</h2>
+    <h3>{{item.completed}}</h3>
+}
+</div>
+
+
+
+</div>
